@@ -4,7 +4,7 @@ Built with [Quarto](https://quarto.org) and published to GitHub Pages on every p
 
 ## First-time setup
 
-1. On GitHub, create a **public** repository named `nimran79.github.io`. Do not add a README.
+1. On GitHub, create a **public** repository named `username.github.io`. Do not add a README.
 2. In its **Settings > Pages**, set **Source** to **GitHub Actions**.
 3. From this folder, run:
 
@@ -16,7 +16,7 @@ Built with [Quarto](https://quarto.org) and published to GitHub Pages on every p
    git push -u origin main
    ```
 
-4. Follow the build in the **Actions** tab. The site appears at <https://nimran79.github.io>.
+4. Follow the build in the **Actions** tab. The site appears at <https://username.github.io>.
 
 ## Updating
 
