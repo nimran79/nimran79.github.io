@@ -1,0 +1,7 @@
+---
+title: "Publications"
+---
+
+See also my [Google Scholar profile](https://scholar.google.com/citations?user=R5369bUAAAAJ&hl=en). Manuscripts under review are on the [projects page](projects.qmd).
+
+{{< include _generated/publications.md >}}

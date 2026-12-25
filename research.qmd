@@ -1,0 +1,45 @@
+---
+title: "Research"
+---
+
+::: {.lead-text}
+I apply deep learning, particularly generative AI and reinforcement learning, to real-world problems such as last-mile delivery and anomaly detection in IoT networks.
+:::
+
+## Drone delivery and vehicle routing
+
+How should a delivery vehicle and its drones share the work of a route? I study this problem when the vehicle drives itself, when traffic changes during the day, and when reinforcement learning is used to improve on heuristic solutions.
+
+```{=html}
+<figure class="route">
+<svg viewBox="0 0 720 170" role="img" aria-label="A vehicle route with three drone side trips" width="100%">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 125H170L250 85H390L460 125H690" stroke="#17635c" stroke-width="5"/>
+<g stroke="#b87914" stroke-width="2.5" stroke-dasharray="2 8"><path d="M170 125L215 28L250 85"/><path d="M250 85L330 150L390 85"/><path d="M460 125L545 35L620 125"/></g></g>
+<g fill="#f4f8f7" stroke="#17635c" stroke-width="4"><circle cx="170" cy="125" r="8"/><circle cx="250" cy="85" r="8"/><circle cx="390" cy="85" r="8"/><circle cx="460" cy="125" r="8"/><circle cx="620" cy="125" r="8"/></g>
+<g fill="#b87914"><circle cx="215" cy="28" r="8"/><circle cx="330" cy="150" r="8"/><circle cx="545" cy="35" r="8"/></g>
+<g fill="#17635c"><rect x="20" y="114" width="22" height="22" rx="3"/><rect x="680" y="114" width="22" height="22" rx="3"/></g>
+</svg>
+<figcaption>The vehicle follows the solid route. Its drone leaves at one stop, serves a customer along the dotted path, and rejoins at a later stop.</figcaption>
+</figure>
+```
+
+Papers: [Adapt-VRPD](publications.qmd#imran2025adapt) (IROS 2025), [SmartPathfinder](publications.qmd#imran2024smartpathfinder) (IROS 2024), [A-VRPD](publications.qmd#imran2023avrpd) (IEEE T-ITS 2023)
+
+## Intelligent transportation and pedestrian safety
+
+I work on sensing for safer and cheaper transportation systems: predicting whether a pedestrian intends to cross using smartwatch sensors, and lowering the operating cost of roadside sensors.
+
+Papers: [WatchPed](publications.qmd#abbasi2023watchped) (IROS 2023), [LPWAN roadside sensors](publications.qmd#imran2022lpwan) (IEEE T-ITS 2022)
+
+## Machine learning for security and anomaly detection
+
+With my students, I develop methods for detecting anomalies in system logs and IoT sensor networks, and for detecting intrusions in communication networks.
+
+Current work: [projects](projects.qmd)
+
+## Large language models in practice
+
+I study what language models can do outside the chat window, such as predicting smartphone context events, and how they compare with traditional resources for learning to program.
+
+Papers: [Smartphone context event prediction](publications.qmd#khan2026smartphone) (SERA 2026)

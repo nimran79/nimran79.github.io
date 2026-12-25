@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: scripts/build_content.py
+  render: ["*.qmd"]
+  resources: [files, fonts]
+
+website:
+  title: "Navid Mohammad Imran"
+  description: "Assistant Professor of Computer Science at William Paterson University"
+  # When you connect your own domain, change this to https://yourdomain.com
+  site-url: https://nimran79.github.io
+  favicon: images/favicon.svg
+  open-graph:
+    image: images/profile.jpg
+  search: true
+  navbar:
+    title: "Navid Imran"
+    right:
+      - {text: Research, href: research.qmd}
+      - {text: Publications, href: publications.qmd}
+      - {text: Projects, href: projects.qmd}
+      - {text: Teaching, href: teaching.qmd}
+      - {text: Students, href: students.qmd}
+      - {text: News, href: news.qmd}
+      - {text: CV, href: cv.qmd}
+  page-footer:
+    center: |
+      © 2026 Navid Mohammad Imran. Made with [Quarto](https://quarto.org).
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: false
+    email-obfuscation: javascript
+    link-external-newwindow: false
+    code-copy: true

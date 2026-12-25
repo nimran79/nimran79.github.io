@@ -1,0 +1,29 @@
+---
+title: "Teaching"
+---
+
+## William Paterson University
+
+| Course | Title | Semesters |
+|:-------|:----------------|:----------------|
+| CS 2300 | Computer Science I | Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026 |
+| CS 2352 | Applied Operating Systems | Spring 2025, Summer 2025, Spring 2026, Summer 2026 |
+| CS 2600/2650 | Discrete Structures | Summer 2025, Spring 2026 |
+| CS 3420/5600 | Data Structure and Algorithms | Fall 2026, Spring 2027 |
+| CS 4035 | System Analysis and Design | Spring 2026 |
+| CS 4060/5060 | Applied Cryptography | Fall 2024, Fall 2025, Summer 2026, Fall 2026 |
+| CS 4400 | Database Management | Fall 2024 |
+| CS 4410/5410 | Computer Architecture | Fall 2025, Fall 2026 |
+
+: {tbl-colwidths="[18,32,50]"}
+
+## University of Memphis
+
+**Instructor.** COMP 3825, Network and Information Assurance (Spring 2023). I taught this undergraduate course independently to 43 students, covering networking fundamentals, cryptography and cybersecurity.
+
+**Graduate teaching assistant.** More than ten undergraduate and graduate courses between Fall 2019 and Spring 2024, including Advanced Computer Networks, Operating Systems, Algorithms, Data Mining, Digital Forensics, Discrete Structures, and introductory programming in Python, Java and C/C++.
+
+## Training in teaching
+
+- Creating an Inclusive and Supportive Learning Environment, a 7-week course from the Association of College and University Educators (ACUE), 2025
+- Credit for Prior Learning workshop, William Paterson University, 2025

@@ -1,0 +1,47 @@
+---
+title: "Projects"
+---
+
+## In progress
+
+::: {.entry}
+### Log-Llama
+
+Scalable log anomaly detection. A lightweight GRU trained on normal logs filters routine entries, and local Llama embeddings classify and explain the uncertain ones.
+
+[With Mohaimenul Chowdhury.]{.meta}
+:::
+
+::: {.entry}
+### Intrusion detection for NASA ground communication networks
+
+A machine learning-based intrusion detection model, developed with a publicly available cybersecurity dataset.
+
+[With Raida Al Hattab. Supported by a NJ Space Grant Consortium internship.]{.meta}
+:::
+
+::: {.entry}
+### Beyond Readability
+
+A comparison of generative AI and traditional web resources for introductory programming education.
+
+[With Rohit Rauniyar.]{.meta}
+:::
+
+## Under review
+
+::: {.entry}
+### Qualia
+
+A hybrid CNN-ViT approach for decoding and modeling pet sentiments from visual data.
+
+[With Aamod Paudel. First prize, poster competition, NJBDA Symposium 2025.]{.meta}
+:::
+
+::: {.entry}
+### Adaptive online anomaly detection for IoT sensor networks
+
+Anomaly detection that handles concept drift, where normal behavior changes over time.
+
+[With Hussain Khan.]{.meta}
+:::

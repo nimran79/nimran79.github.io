@@ -1,0 +1,5 @@
+---
+title: "News"
+---
+
+{{< include _generated/news.md >}}

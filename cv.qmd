@@ -1,0 +1,39 @@
+---
+title: "CV"
+---
+
+[Download the full CV (PDF)](files/Navid_Imran_CV.pdf){.btn-cv}
+
+## Appointments
+
+- **Assistant Professor (tenure-track)**, Department of Computer Science, William Paterson University, 2024 to present
+- **Graduate Assistant**, Department of Computer Science, University of Memphis, 2019 to 2024
+- **Graduate Instructor**, Department of Computer Science, University of Memphis, Spring 2023
+- **Data Analyst (Intern)**, UMRF Ventures, Memphis, Summer 2022
+- **Test Engineer**, Itron Inc., Waseca, Minnesota, 2017 to 2019
+
+## Education
+
+- **Ph.D., Computer Science**, University of Memphis, 2024
+- **M.S., Computer Science**, University of Memphis, 2022
+- **B.S., Electrical Engineering**, South Dakota State University, 2016
+
+## Honors and awards
+
+- First prize, poster, 18th Annual Computer Science Research Symposium, University of Memphis, 2023 ([news story](https://www.memphis.edu/cs/news_and_events/news/2023_research_symposium.php))
+- Graduate Student Association Travel Award, University of Memphis, 2023
+- Travel Grant, College of Arts & Science, University of Memphis, 2023
+- Bennett Fellowship, South Dakota State University, 2015 to 2016
+- Center for Power Systems Scholarship, South Dakota State University, 2015
+
+## Professional service
+
+**Journal reviewer:** IEEE Transactions on Intelligent Transportation Systems, IEEE Transactions on Mobile Computing, PLOS One, International Journal of Production Research
+
+**Conference reviewer:** ICRA, IROS, IJCNN, IEEE CCNC, IEEE SSCI
+
+**Grant reviewer:** Natural Sciences and Engineering Research Council of Canada (NSERC)
+
+**University:** University Core Curriculum Council, representing the College of Science and Health (since Fall 2025); Faculty Search Committee, Computer Science (2025)
+
+**Memberships:** IEEE, IEEE Computer Society, IEEE-Eta Kappa Nu, National Society of Professional Engineers
