@@ -21,7 +21,7 @@ website:
       - {text: Publications, href: publications.qmd}
       - {text: Projects, href: projects.qmd}
       - {text: Teaching, href: teaching.qmd}
-      - {text: Students, href: students.qmd}
+      - {text: Lab, href: lab.qmd}
       - {text: News, href: news.qmd}
       - {text: CV, href: cv.qmd}
   page-footer:

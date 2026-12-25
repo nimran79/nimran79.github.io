@@ -1,0 +1,45 @@
+---
+title: "AIRMAST Lab"
+subtitle: "AI for Real-World Mobility and Secure Technologies"
+aliases: [students.html]
+---
+
+::: {.lead-text}
+The AIRMAST Lab develops AI methods for systems that move, sense and connect, from delivery drones and roadside sensors to the networks behind them. Based in the Department of Computer Science at William Paterson University, we work with students on problems in transportation, cybersecurity and everyday uses of machine learning.
+:::
+
+## What we work on
+
+- **Mobility:** routing delivery vehicles and drones, and predicting when pedestrians will cross
+- **Security:** detecting intrusions and anomalies in networks, system logs and IoT sensors
+- **Applied machine learning:** language models for smartphone behavior and programming education, and visual models of pet sentiment
+
+See our [projects](projects.qmd) and [publications](publications.qmd).
+
+## Lab members
+
+**Director:** [Navid Mohammad Imran](index.qmd), Assistant Professor of Computer Science
+
+| Student | Project | Semesters |
+|:--------|:----------------|:--------|
+| Raida Al Hattab | Intrusion detection for NASA ground communication networks | Fall 2026 to Spring 2027 |
+| Mohaimenul Chowdhury | Log-Llama: scalable log anomaly detection | Summer and Fall 2026 |
+| Rohit Rauniyar | Beyond Readability: generative AI and web resources in programming education | Fall 2025 to Spring 2026 |
+| Hussain Khan | Adaptive online anomaly detection for IoT sensor networks | Fall 2025 |
+| Aamod Paudel | Qualia: modeling pet sentiments from visual data | Spring 2025 |
+
+: {tbl-colwidths="[26,48,26]"}
+
+## Join the lab
+
+We welcome students interested in machine learning, cybersecurity and intelligent transportation. If you are a William Paterson student and would like to get involved, email me at <imrann@wpunj.edu> with:
+
+- the topic on my [research](research.qmd) or [projects](projects.qmd) page that interests you
+- the relevant courses you have taken and the programming languages you know
+- how many hours a week you can commit, and for which semester
+
+## Other mentoring
+
+- **Faculty mentor**, William Paterson University, 2025 to 2026
+- **Aspire Program mentor**, William Paterson University, summer 2025: advised three undergraduates on research projects
+- **Alumni mentor**, South Dakota State University, 2024 to 2025: advised a computer science Ph.D. student on academic careers
