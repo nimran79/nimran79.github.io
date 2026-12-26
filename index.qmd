@@ -10,6 +10,8 @@ about:
   image-width: 15rem
   links:
     - {text: CV, href: files/Navid_Imran_CV.pdf}
+    - {text: Email, href: "mailto:imrann@wpunj.edu"}
+    - {text: University Page, href: "https://wpconnect.wpunj.edu/directories/faculty/default.cfm?user=imrann"}
     - {text: Google Scholar, href: "https://scholar.google.com/citations?user=R5369bUAAAAJ&hl=en"}
     - {text: ORCID, href: "https://orcid.org/0000-0002-9872-1345"}
     - {text: GitHub, href: "https://github.com/nimran79"}
