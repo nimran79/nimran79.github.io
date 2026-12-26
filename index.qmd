@@ -19,10 +19,10 @@ about:
 ---
 
 ::: {.lead-text}
-I am an Assistant Professor in the Department of Computer Science at William Paterson University in New Jersey. I work on intelligent transportation systems, machine learning and cybersecurity, including how drones and self-driving cars can deliver packages together. I direct the [AIRMAST Lab](lab.qmd).
+I am an Assistant Professor in the Department of Computer Science at **William Paterson University** in New Jersey where I direct the [AIRMAST Lab](lab.qmd). My research focuses on intelligent transportation systems, machine learning and cybersecurity, including how drones and self-driving cars can deliver packages together. 
 :::
 
-My research has appeared in *IEEE Transactions on Intelligent Transportation Systems* and at the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). I completed my Ph.D. and M.S. in Computer Science at the University of Memphis and my B.S. in Electrical Engineering at South Dakota State University. Before my Ph.D., I was a test engineer at Itron in Minnesota.
+My research has appeared in IEEE Transactions on Intelligent Transportation Systems (T-ITS), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) etc. I completed my Ph.D. and M.S. in Computer Science at the University of Memphis and my B.S. in Electrical Engineering at South Dakota State University. Before my Ph.D., I was a test engineer at Itron in Minnesota.
 
 In my free time I love to travel, play chess and read fiction.
 
